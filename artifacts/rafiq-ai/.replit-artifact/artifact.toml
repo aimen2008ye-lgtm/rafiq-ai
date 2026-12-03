@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Rafiq AI – رفيق AI للطالب اليمني"
+description = "A mobile-first Arabic learning companion foundation for Yemeni students, built with right-to-left support and room to grow into student and administrator experiences."
+version = "1.0.0"
+id = "artifacts/rafiq-ai"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24400
+
+[services.development]
+run = "pnpm --filter @workspace/rafiq-ai run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/rafiq-ai", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/rafiq-ai/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24400"
+BASE_PATH = "/"

@@ -1,0 +1,13 @@
+node_modules
+.git
+.env
+*.pdf
+*.zip
+*.log
+كتب ثالث ثانوي
+كتب_الصف_التاسع
+كتب_الصف_الثالث_الثانوي
+scratch
+scripts/rafiq_ai_backup.sql
+artifacts/rafiq-ai/dist
+artifacts/api-server/dist

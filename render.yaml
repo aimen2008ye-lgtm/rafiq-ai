@@ -1,0 +1,27 @@
+# Render Blueprint for Rafiq AI – One-Click Cloud Deployment
+databases:
+  - name: rafiq-ai-db
+    databaseName: rafiq_ai
+    user: rafiq_user
+    plan: free
+
+services:
+  - type: web
+    name: rafiq-ai
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /api/healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "10000"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: rafiq-ai-db
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+      - key: GEMINI_API_KEY
+        sync: false
