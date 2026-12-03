@@ -1,7 +1,7 @@
 // Service Worker for Rafiq AI – PWA & Full Offline Mode
 // إصدار ذاكرة التخزين المؤقت
-const STATIC_CACHE_NAME = 'rafiq-ai-static-v7';
-const DYNAMIC_CACHE_NAME = 'rafiq-ai-dynamic-v7';
+const STATIC_CACHE_NAME = 'rafiq-ai-static-v8';
+const DYNAMIC_CACHE_NAME = 'rafiq-ai-dynamic-v8';
 
 // الأصول الأساسية المطلوب تحميلها مسبقاً للعمل بدون إنترنت
 const PRECACHE_ASSETS = [

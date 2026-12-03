@@ -8,7 +8,7 @@
  * 2. افتح مجلد android في Android Studio لبناء ملف APK أو AAB لمتجر Google Play.
  */
 
-const liveUrl = process.env.RAFIQ_LIVE_URL?.trim();
+const liveUrl = process.env.RAFIQ_LIVE_URL?.trim() || 'https://rafiq-ai-production-cf2b255f.up.railway.app';
 
 const config = {
   appId: 'ye.rafiqai.student',
