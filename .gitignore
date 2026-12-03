@@ -57,6 +57,11 @@ __pycache__/
 .cache/
 .local/
 
+# Mobile native build outputs
+artifacts/rafiq-mobile/.expo/
+artifacts/rafiq-mobile/android/
+artifacts/rafiq-mobile/ios/
+
 # Secrets & local-only files
 .env
 *.zip

@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "رفيق AI للطالب اليمني",
+    "slug": "rafiq-ai-yemen",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#155da9"
+    },
+    "android": {
+      "package": "ye.rafiqai.student",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#155da9",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      },
+      "predictiveBackGestureEnabled": true,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "يحتاج تطبيق رفيق AI إلى إذن الكاميرا لتصوير المسائل وحلها.",
+          "photosPermission": "يحتاج تطبيق رفيق AI إلى إذن الصور لاختيار صورة المسألة."
+        }
+      ]
+    ],
+    "extra": {
+      "supportsRTL": true,
+      "apiBaseUrl": "https://rafiq-ai-production-cf2b255f.up.railway.app"
+    }
+  }
+}
